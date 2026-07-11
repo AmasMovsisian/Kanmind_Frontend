@@ -60,7 +60,7 @@ The backend project is required because this frontend communicates with the KanM
 
 ```bash
 git clone <repository-url>
-cd KanMind-Frontend
+cd KanMind_Frontend
 ```
 
 ### 2. Start the Backend
@@ -152,4 +152,6 @@ The developer does not assume any responsibility or liability for damages, data 
 ## Author
 
 **KanMind Frontend Project**  
-Developed by Amas Movsisian
+
+Created as part of the **Developer Akademie learning program**.
+Developed for educational purposes to practice frontend development with Vanilla JavaScript and REST API integration.
